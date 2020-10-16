@@ -7,7 +7,7 @@ Team Members:
 |enter name             |fredford       |fredford        |   
 |Muhamamd Mazhar Hussain|hussain2       |PapaMazi        |
 |Michelle Xiu Wang      |mxwang         |mxiuwang        |
-|enter name             |mzuniga        |Mela2793        |
+|Melanie Zuniga         |mzuniga        |Mela2793        |
 |Scott Kavalinas        |skavalin       |scottkavalinas  |
 
 add other wiki stuff

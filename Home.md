@@ -9,5 +9,3 @@ Team Members:
 |Michelle Xiu Wang      |mxwang         |mxiuwang        |
 |Melanie Zuniga         |mzuniga        |Mela2793        |
 |Scott Kavalinas        |skavalin       |scottkavalinas  |
-
-add other wiki stuff

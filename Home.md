@@ -6,7 +6,7 @@ Team Members:
 |enter name             |bding          |Wenrrr          |
 |enter name             |fredford       |fredford        |   
 |Muhamamd Mazhar Hussain|hussain2       |PapaMazi        |
-|enter name             |mxwang         |mxiuwang        |
+|Michelle Xiu Wang      |mxwang         |mxiuwang        |
 |enter name             |mzuniga        |Mela2793        |
 |enter name             |skavalin       |scottkavalinas  |
 

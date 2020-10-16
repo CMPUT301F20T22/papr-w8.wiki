@@ -9,3 +9,5 @@ Team Members:
 |enter name             |mxwang         |mxiuwang        |
 |enter name             |mzuniga        |Mela2793        |
 |enter name             |skavalin       |scottkavalinas  |
+
+add other wiki stuff

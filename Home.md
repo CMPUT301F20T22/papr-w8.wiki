@@ -8,6 +8,6 @@ Team Members:
 |Muhamamd Mazhar Hussain|hussain2       |PapaMazi        |
 |Michelle Xiu Wang      |mxwang         |mxiuwang        |
 |enter name             |mzuniga        |Mela2793        |
-|enter name             |skavalin       |scottkavalinas  |
+|Scott Kavalinas        |skavalin       |scottkavalinas  |
 
 add other wiki stuff

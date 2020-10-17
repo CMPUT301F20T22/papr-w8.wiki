@@ -1,1 +1,1 @@
-[See "Issues"](https://github.com/CMPUT301F20T22/papr-w8/issues)
+See ["Backlog"](https://github.com/CMPUT301F20T22/papr-w8/projects/2) column in papr-w8 project board.

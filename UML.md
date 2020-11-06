@@ -1,1 +1,1 @@
-![](https://github.com/CMPUT301F20T22/papr-w8/blob/master/papr-w8/app/src/main/res/drawable/uml.png)
+![](https://github.com/CMPUT301F20T22/papr-w8/blob/master/doc/uml%20updated.png)

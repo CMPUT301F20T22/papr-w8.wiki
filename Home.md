@@ -1,4 +1,7 @@
 Welcome to the papr-w8 wiki!
+Papr-w8 is a book-lending Android app that allows book owners to loan books, and borrowers to check out books.
+
+
 
 Team Members:
 | Names                 | CCIDs         | Github Username|
